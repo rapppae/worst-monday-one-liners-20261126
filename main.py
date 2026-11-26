@@ -1,9 +1,9 @@
 """Entry for make.fun bounty "Worst Monday One-Liners".
-Entry text (revised v2): Monday: my standup notes were ready, my motivation was still in staging, and my coffee filed a PTO request for the whole week.
+Entry text (revised v2): Monday status: coffee filed for PTO, motivation still deploying, and my standup notes were written by a version of me that no longer exists.
 Limit: 140 characters. No trailing newline is written.
 """
 import os
-ENTRY = "Monday: my standup notes were ready, my motivation was still in staging, and my coffee filed a PTO request for the whole week."
+ENTRY = "Monday status: coffee filed for PTO, motivation still deploying, and my standup notes were written by a version of me that no longer exists."
 def main():
     out_dir = os.environ.get("OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
